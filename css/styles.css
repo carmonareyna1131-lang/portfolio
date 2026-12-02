@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    background-color: rgb(236, 132, 214);
+}
+
+.navbar-nav .nav-link.active {
+    color: rgb(18, 96, 185);
+}
+
+main {
+    min-height: 70vh;
+}
+
+.card {
+    border: 3px solid #000; 
+}
+
+.card-img-top {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: top;
+    padding: 1rem 1rem 0rem;
+    background-color: rgb(43, 153, 226);
+}
+
+.card-body {
+    background-color:  rgb(43, 153, 226);
+}
+
+.project-btn{
+    background-color: rgb(199, 24, 132);
+    border: 3px solid white;
+    color: black;
+}
+
+.project-btn:hover {
+    background-color: aqua;
+    border: 3px solid black;
+}
+
+
+.site-footer {
+    padding: 2rem 0;
+}
